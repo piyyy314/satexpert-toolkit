@@ -1,6 +1,19 @@
-# SatExpert Toolkit
+<div align="center">
 
-A web dashboard for satellite-communications field work. It bundles a field toolkit, link-budget and look-angle calculators, and a view of the owner's GitHub profile, repositories and activity, plus a small local project tracker.
+# ◇ SATEXPERT // FIELD SYSTEMS CONSOLE
+
+**SATCOM CALCULATORS · REPOSITORY SIGNALS · PROJECT WORKSPACE**
+
+[![Build](https://github.com/piyyy314/satexpert-toolkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/satexpert-toolkit/actions/workflows/ci.yml)
+[![React](https://img.shields.io/badge/React-in%20package-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-in%20package-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+
+*A field-oriented web toolkit for satellite communications calculations, operational reference workflows, repository activity, and lightweight project tracking.*
+
+**License status:** `package.json` declares MIT, but the repository currently has no root `LICENSE` file. A license badge is withheld until the license text and copyright attribution are confirmed.
+
+</div>
+
 
 ## Stack
 
